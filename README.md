@@ -1,7 +1,7 @@
 # SOC Analyst Portfolio
 
 ## About Me
-I am an Electronics and Communication Engineering graduate transitioning into Cybersecurity, with over 6 years of previous experience in Sales Engineering and Application Engineering.
+I am an Electronics and Communication Engineering graduate transitioning into Cybersecurity, with over 5 years of previous experience in Sales Engineering and Application Engineering.
 
 I am currently developing practical skills for a Junior SOC Analyst / SOC Analyst L1 role.
 
